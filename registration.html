@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>College Registration Form</title>
+</head>
+<body>
+
+<form action="daytona.html" method="get">
+    <table border="0" align="center" style="background-color: rgb(255, 163, 240);">
+
+        <tr>
+            <th colspan="2"><strong>COLLEGE REGISTRATION FORM</strong></th>
+        </tr>
+        
+        <tr>
+            <td>First Name*</td>
+            <td><input type="text" name="first_name" required></td></td>
+        </tr>
+
+        <tr>
+            <td>Middle Name</td>
+            <td><input type="text" name="middle_name"></td>
+        </tr>
+
+        <tr>
+            <td>Last Name*</td>
+            <td><input type="text" name="last_name" required></td>
+        </tr>
+
+        <tr>
+            <td>Birthday*</td>
+            <td><input type="date" name="birthday" required></td>
+        </tr>
+
+        <tr>
+            <td>Birthplace*</td>
+            <td><input type="text" name="birthplace" required></td>
+        </tr>
+
+        <tr>
+            <td>Age*</td>
+            <td><input type="number" name="age" required></td>
+        </tr>
+
+        <tr>
+            <td>Year Level*</td>
+            <td>
+                <select name="year" required>
+                    <option value="">Select Year Level</option>
+                    <option value="1st">1st Year</option>
+                    <option value="2nd">2nd Year</option>
+                    <option value="3rd">3rd Year</option>
+                    <option value="4th">4th Year</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Course*</td>
+            <td>
+                <select name="course" required>
+                    <option value="">Select Course</option>
+                    <option value="act">ACT (Associate in Computer Technology)</option>
+                    <option value="bsoa">BSOA (Business Office Administration)</option>
+                    <option value="entrep">ENTREP (Entrepreneurship)</option>
+                    <option value="hm">HM (Hospitality Management)</option>
+                    <option value="ct">CT (Computer Technology)</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Citizenship*</td>
+            <td>
+                <input type="radio" name="citizenship" value="Filipino" required> Filipino
+                <input type="radio" name="citizenship" value="Other"> Other
+            </td>
+        </tr>
+
+        <tr>
+            <td>Sex*</td>
+            <td>
+                <input type="radio" name="sex" value="Male" required> Male
+                <input type="radio" name="sex" value="Female"> Female
+            </td>
+        </tr>
+
+        <tr>
+            <td>Civil Status*</td>
+            <td>
+                <select name="status" required>
+                    <option value="">Select Status</option>
+                    <option value="Single">Single</option>
+                    <option value="Married">Married</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Region*</td>
+            <td><input type="text" name="region" required></td>
+        </tr>
+
+        <tr>
+            <td>Province*</td>
+            <td><input type="text" name="province" required></td>
+        </tr>
+
+        <tr>
+            <td>City*</td>
+            <td><input type="text" name="city" required></td>
+        </tr>
+
+        <tr>
+            <td>Barangay*</td>
+            <td><input type="text" name="barangay" required></td>
+        </tr>
+
+        <tr>
+            <td>House No./Street*</td>
+            <td><input type="text" name="address" required></td>
+        </tr>
+
+        <tr>
+            <td>Contact No.*</td>
+            <td><input type="tel" name="contact" required></td>
+        </tr>
+
+            <td style="color: black;"><br><br>Credentials Submitted*</td>
+            <td colspan="2"></td>
+            </tr>
+            
+            <tr><td></td>
+            <td>
+                <input type="checkbox" name="credentials" value="Form138"> Form 138<br>
+                <input type="checkbox" name="credentials" value="Form137"> Form 137<br>
+                <input type="checkbox" name="credentials" value="Birth Certificate"> Birth Certificate<br>
+                <input type="checkbox" name="credentials" value="Good Moral"> Good Moral Certificate<br>
+                <input type="checkbox" name="credentials" value="Transfer"> Certificate of Transfer Credentials<br>
+                <input type="checkbox" name="credentials" value="TOR"> Transcript of Records<br>
+                <input type="checkbox" name="credentials" value="Summer Permit"> Summer Permit to Cross Enroll<br>
+                <input type="checkbox" name="credentials" value="Picture"> Picture<br>
+                <input type="checkbox" name="credentials" value="PSA"> PSA/NSO
+
+        <tr>
+            <td colspan="2" align="center">
+                <input type="submit" value="Submit" style="background-color: rgb(73, 213, 73);">
+                <input type="reset" value="Clear" style="background-color: rgb(247, 119, 64);">
+            </td>
+        </tr>
+
+    </table>
+</form>
+
+</body>
+</html>
